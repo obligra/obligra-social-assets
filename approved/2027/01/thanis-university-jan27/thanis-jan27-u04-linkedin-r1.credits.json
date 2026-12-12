@@ -1,0 +1,31 @@
+{
+  "title": "Thanis LinkedIn January 2027 university card U04",
+  "image_filename": "thanis-jan27-u04-linkedin-r1.png",
+  "revision": "r1",
+  "date": "2027-01-15",
+  "sha256": "b2a21856d60d0934047206fd079f7a8506c02ff4ca7687cc47da9a6254e30ba5",
+  "byte_length": 891808,
+  "width": 1080,
+  "height": 1350,
+  "mime_type": "image/png",
+  "photographer": "Amit Ranjan",
+  "source_url": "https://unsplash.com/photos/3S0Ucv4BDCk",
+  "license_url": "https://unsplash.com/license",
+  "brand": {
+    "treatment": "Official bracket-T and Thanis.ai lockup rasterized from the thanis.ai SVG, proportionally scaled. No redrawn mark."
+  },
+  "fonts": [
+    {
+      "name": "Caladea",
+      "license": "SIL Open Font License 1.1",
+      "license_url": "https://openfontlicense.org"
+    },
+    {
+      "name": "Inter",
+      "license": "SIL Open Font License 1.1",
+      "license_url": "https://openfontlicense.org"
+    }
+  ],
+  "font_usage": "Rasterized lettering only; no font files embedded.",
+  "rights": "Thanis and Obligra names, marks and artwork retain their existing rights. Photo used under the Unsplash License. Public hosting grants no blanket third-party license."
+}
