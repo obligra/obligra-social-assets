@@ -1,0 +1,29 @@
+{
+  "image_filename": "TL-20261221-0900-load-bearing-assumption-r1.png",
+  "revision": "r1",
+  "sha256": "74e4aa762f763ca2412458b05bee7edc325cb8a37b3e7fa3b1096244998063b0",
+  "width": 1080,
+  "height": 1350,
+  "mime_type": "image/png",
+  "photographer": null,
+  "source_url": "https://www.thanis.ai/thanis_logo.svg",
+  "license_url": null,
+  "photography": "No photographs or third-party illustrations; text-only editorial card.",
+  "brand": "Official Thanis lockup rasterized from SVG; retained unchanged.",
+  "fonts": [
+    {
+      "name": "Caladea",
+      "source_url": "https://github.com/huertatipografica/Caladea",
+      "license": "SIL OFL 1.1",
+      "license_url": "https://openfontlicense.org"
+    },
+    {
+      "name": "Inter",
+      "source_url": "https://github.com/rsms/inter",
+      "license": "SIL OFL 1.1",
+      "license_url": "https://openfontlicense.org"
+    }
+  ],
+  "rights": "Thanis marks retain existing rights. No blanket license granted.",
+  "provenance": "Finished Thanis LinkedIn card for Dec 17-23 2026, approved for scheduling on Dec 13 2026. No content changes."
+}

@@ -1,0 +1,29 @@
+{
+  "image_filename": "TL-20261221-1500-revise-before-editor-r1.png",
+  "revision": "r1",
+  "sha256": "ad3680ec04d72f42cd450cfe5bc658b7f54e44b52581d84ab3eceeba5c46d3a6",
+  "width": 1080,
+  "height": 1350,
+  "mime_type": "image/png",
+  "photographer": null,
+  "source_url": "https://www.thanis.ai/thanis_logo.svg",
+  "license_url": null,
+  "photography": "No photographs or third-party illustrations; text-only editorial card.",
+  "brand": "Official Thanis lockup rasterized from SVG; retained unchanged.",
+  "fonts": [
+    {
+      "name": "Caladea",
+      "source_url": "https://github.com/huertatipografica/Caladea",
+      "license": "SIL OFL 1.1",
+      "license_url": "https://openfontlicense.org"
+    },
+    {
+      "name": "Inter",
+      "source_url": "https://github.com/rsms/inter",
+      "license": "SIL OFL 1.1",
+      "license_url": "https://openfontlicense.org"
+    }
+  ],
+  "rights": "Thanis marks retain existing rights. No blanket license granted.",
+  "provenance": "Finished Thanis LinkedIn card for Dec 17-23 2026, approved for scheduling on Dec 13 2026. No content changes."
+}
